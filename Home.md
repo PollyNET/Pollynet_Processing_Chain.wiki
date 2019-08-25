@@ -1,1 +1,1 @@
-Welcome to the Pollynet_Processing_Chain wiki!
+This document will show you how the pollynet processing program works and how to add a new processing routine for new polly systems. Before your reading, we highly suggest you to turn to the paper ["The automated multiwavelength Raman polarization and water-vapor lidar PollyXT: the neXT generation"](https://www.atmos-chem-phys.net/16/5111/2016/) to have a general idea about **PollyXT**.
